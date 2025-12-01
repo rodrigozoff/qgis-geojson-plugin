@@ -1,0 +1,3622 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.7125331,
+          -34.5426305,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#097138",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RNO-201",
+        "index": 0,
+        "nombre": "RNO-201 - parada: 0",
+        "parada": 0,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.7026762,
+          -34.5323316,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#097138",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RNO-201",
+        "index": 1,
+        "nombre": "RNO-201 - parada: 1",
+        "parada": 1,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.6818245,
+          -34.5471046,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#097138",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RNO-201",
+        "index": 2,
+        "nombre": "RNO-201 - parada: 2",
+        "parada": 2,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.6719905,
+          -34.5542789,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#097138",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RNO-201",
+        "index": 3,
+        "nombre": "RNO-201 - parada: 3",
+        "parada": 3,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.6465509,
+          -34.5749514,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#097138",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RNO-201",
+        "index": 4,
+        "nombre": "RNO-201 - parada: 4",
+        "parada": 4,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.6277325,
+          -34.5896498,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#097138",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RNO-201",
+        "index": 5,
+        "nombre": "RNO-201 - parada: 5",
+        "parada": 5,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.5962765,
+          -34.6055554,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#097138",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RNO-201",
+        "index": 6,
+        "nombre": "RNO-201 - parada: 6",
+        "parada": 6,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.5900548,
+          -34.6119082,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#097138",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RNO-201",
+        "index": 7,
+        "nombre": "RNO-201 - parada: 7",
+        "parada": 7,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.6170032,
+          -34.5630396,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#7cb342",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RNO-R8",
+        "index": 0,
+        "nombre": "RNO-R8 - parada: 0",
+        "parada": 0,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.5987213,
+          -34.5628197,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#7cb342",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RNO-R8",
+        "index": 1,
+        "nombre": "RNO-R8 - parada: 1",
+        "parada": 1,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.5860827,
+          -34.5633753,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#7cb342",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RNO-R8",
+        "index": 2,
+        "nombre": "RNO-R8 - parada: 2",
+        "parada": 2,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.5693034,
+          -34.5651431,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#7cb342",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RNO-R8",
+        "index": 3,
+        "nombre": "RNO-R8 - parada: 3",
+        "parada": 3,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.5422047,
+          -34.578068,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#7cb342",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RNO-R8",
+        "index": 4,
+        "nombre": "RNO-R8 - parada: 4",
+        "parada": 4,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.5212917,
+          -34.5888017,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#7cb342",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RNO-R8",
+        "index": 5,
+        "nombre": "RNO-R8 - parada: 5",
+        "parada": 5,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4930688,
+          -34.5972079,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#7cb342",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RNO-R8",
+        "index": 6,
+        "nombre": "RNO-R8 - parada: 6",
+        "parada": 6,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4803849,
+          -34.5991568,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#7cb342",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RNO-R8",
+        "index": 7,
+        "nombre": "RNO-R8 - parada: 7",
+        "parada": 7,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.5090112,
+          -34.8991126,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#9c27b0",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RSO-Ezeiza",
+        "index": 0,
+        "nombre": "RSO-Ezeiza - parada: 0",
+        "parada": 0,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.504755,
+          -34.886204,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#9c27b0",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RSO-Ezeiza",
+        "index": 1,
+        "nombre": "RSO-Ezeiza - parada: 1",
+        "parada": 1,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.5028861,
+          -34.8536231,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#9c27b0",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RSO-Ezeiza",
+        "index": 2,
+        "nombre": "RSO-Ezeiza - parada: 2",
+        "parada": 2,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4763688,
+          -34.6732622,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#9c27b0",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RSO-Ezeiza",
+        "index": 3,
+        "nombre": "RSO-Ezeiza - parada: 3",
+        "parada": 3,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.6139364,
+          -34.7537369,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#1a237e",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RSO-R3",
+        "index": 0,
+        "nombre": "RSO-R3 - parada: 0",
+        "parada": 0,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.5956471,
+          -34.7199317,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#1a237e",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RSO-R3",
+        "index": 1,
+        "nombre": "RSO-R3 - parada: 1",
+        "parada": 1,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.5902258,
+          -34.7119613,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#1a237e",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RSO-R3",
+        "index": 2,
+        "nombre": "RSO-R3 - parada: 2",
+        "parada": 2,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.5802036,
+          -34.701759,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#1a237e",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RSO-R3",
+        "index": 3,
+        "nombre": "RSO-R3 - parada: 3",
+        "parada": 3,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.5571046,
+          -34.6846605,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#1a237e",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RSO-R3",
+        "index": 4,
+        "nombre": "RSO-R3 - parada: 4",
+        "parada": 4,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.5373421,
+          -34.6709303,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#1a237e",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RSO-R3",
+        "index": 5,
+        "nombre": "RSO-R3 - parada: 5",
+        "parada": 5,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.5279809,
+          -34.6662414,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#1a237e",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RSO-R3",
+        "index": 6,
+        "nombre": "RSO-R3 - parada: 6",
+        "parada": 6,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.5165771,
+          -34.6616796,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#1a237e",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RSO-R3",
+        "index": 7,
+        "nombre": "RSO-R3 - parada: 7",
+        "parada": 7,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.5052683,
+          -34.6544034,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#1a237e",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RSO-R3",
+        "index": 8,
+        "nombre": "RSO-R3 - parada: 8",
+        "parada": 8,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.5009129,
+          -34.6502333,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#1a237e",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RSO-R3",
+        "index": 9,
+        "nombre": "RSO-R3 - parada: 9",
+        "parada": 9,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4631809,
+          -34.6343455,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#1a237e",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RSO-R3",
+        "index": 10,
+        "nombre": "RSO-R3 - parada: 10",
+        "parada": 10,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.7902009,
+          -34.6488161,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#a1c2fa",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RO-R7",
+        "index": 0,
+        "nombre": "RO-R7 - parada: 0",
+        "parada": 0,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.7268485,
+          -34.6663155,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#a1c2fa",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RO-R7",
+        "index": 1,
+        "nombre": "RO-R7 - parada: 1",
+        "parada": 1,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.6871953,
+          -34.664482,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#a1c2fa",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RO-R7",
+        "index": 2,
+        "nombre": "RO-R7 - parada: 2",
+        "parada": 2,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.6302968,
+          -34.653119,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#a1c2fa",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RO-R7",
+        "index": 3,
+        "nombre": "RO-R7 - parada: 3",
+        "parada": 3,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.5942662,
+          -34.6462208,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#a1c2fa",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RO-R7",
+        "index": 4,
+        "nombre": "RO-R7 - parada: 4",
+        "parada": 4,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.569538,
+          -34.6415747,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#a1c2fa",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RO-R7",
+        "index": 5,
+        "nombre": "RO-R7 - parada: 5",
+        "parada": 5,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.5369111,
+          -34.6399973,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#a1c2fa",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RO-R7",
+        "index": 6,
+        "nombre": "RO-R7 - parada: 6",
+        "parada": 6,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.955702,
+          -34.9202341,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#ce93d8",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RSE-Yrigoyen",
+        "index": 0,
+        "nombre": "RSE-Yrigoyen - parada: 0",
+        "parada": 0,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.9554175,
+          -34.8888922,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#ce93d8",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RSE-Yrigoyen",
+        "index": 1,
+        "nombre": "RSE-Yrigoyen - parada: 1",
+        "parada": 1,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.2049783,
+          -34.7592315,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#ce93d8",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RSE-Yrigoyen",
+        "index": 2,
+        "nombre": "RSE-Yrigoyen - parada: 2",
+        "parada": 2,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.2237097,
+          -34.7489146,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#ce93d8",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RSE-Yrigoyen",
+        "index": 3,
+        "nombre": "RSE-Yrigoyen - parada: 3",
+        "parada": 3,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.2379066,
+          -34.7394492,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#ce93d8",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RSE-Yrigoyen",
+        "index": 4,
+        "nombre": "RSE-Yrigoyen - parada: 4",
+        "parada": 4,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.2618779,
+          -34.7275606,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#ce93d8",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RSE-Yrigoyen",
+        "index": 5,
+        "nombre": "RSE-Yrigoyen - parada: 5",
+        "parada": 5,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.2751514,
+          -34.7120655,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#ce93d8",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RSE-Yrigoyen",
+        "index": 6,
+        "nombre": "RSE-Yrigoyen - parada: 6",
+        "parada": 6,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3899583,
+          -34.8876357,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#f48fb1",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RS-Yrigoyen",
+        "index": 0,
+        "nombre": "RS-Yrigoyen - parada: 0",
+        "parada": 0,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3893993,
+          -34.8730042,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#f48fb1",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RS-Yrigoyen",
+        "index": 1,
+        "nombre": "RS-Yrigoyen - parada: 1",
+        "parada": 1,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3900496,
+          -34.8610689,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#f48fb1",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RS-Yrigoyen",
+        "index": 2,
+        "nombre": "RS-Yrigoyen - parada: 2",
+        "parada": 2,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3971024,
+          -34.8496631,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#f48fb1",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RS-Yrigoyen",
+        "index": 3,
+        "nombre": "RS-Yrigoyen - parada: 3",
+        "parada": 3,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3986797,
+          -34.8288728,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#f48fb1",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RS-Yrigoyen",
+        "index": 4,
+        "nombre": "RS-Yrigoyen - parada: 4",
+        "parada": 4,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.394934,
+          -34.8179138,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#f48fb1",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RS-Yrigoyen",
+        "index": 5,
+        "nombre": "RS-Yrigoyen - parada: 5",
+        "parada": 5,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4018176,
+          -34.8087913,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#f48fb1",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RS-Yrigoyen",
+        "index": 6,
+        "nombre": "RS-Yrigoyen - parada: 6",
+        "parada": 6,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4088962,
+          -34.7956773,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#f48fb1",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RS-Yrigoyen",
+        "index": 7,
+        "nombre": "RS-Yrigoyen - parada: 7",
+        "parada": 7,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4063855,
+          -34.781078,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#f48fb1",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RS-Yrigoyen",
+        "index": 8,
+        "nombre": "RS-Yrigoyen - parada: 8",
+        "parada": 8,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4027111,
+          -34.7617405,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#f48fb1",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RS-Yrigoyen",
+        "index": 9,
+        "nombre": "RS-Yrigoyen - parada: 9",
+        "parada": 9,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4013871,
+          -34.7555354,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#f48fb1",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RS-Yrigoyen",
+        "index": 10,
+        "nombre": "RS-Yrigoyen - parada: 10",
+        "parada": 10,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3998168,
+          -34.7487793,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#f48fb1",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RS-Yrigoyen",
+        "index": 11,
+        "nombre": "RS-Yrigoyen - parada: 11",
+        "parada": 11,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3987188,
+          -34.7427636,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#f48fb1",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RS-Yrigoyen",
+        "index": 12,
+        "nombre": "RS-Yrigoyen - parada: 12",
+        "parada": 12,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3953752,
+          -34.7264732,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#f48fb1",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RS-Yrigoyen",
+        "index": 13,
+        "nombre": "RS-Yrigoyen - parada: 13",
+        "parada": 13,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3916022,
+          -34.7084613,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#f48fb1",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RS-Yrigoyen",
+        "index": 14,
+        "nombre": "RS-Yrigoyen - parada: 14",
+        "parada": 14,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3919057,
+          -34.6986184,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#f48fb1",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RS-Yrigoyen",
+        "index": 15,
+        "nombre": "RS-Yrigoyen - parada: 15",
+        "parada": 15,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3860751,
+          -34.6844475,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#f48fb1",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RS-Yrigoyen",
+        "index": 16,
+        "nombre": "RS-Yrigoyen - parada: 16",
+        "parada": 16,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.379882,
+          -34.6685776,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#f48fb1",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RS-Yrigoyen",
+        "index": 17,
+        "nombre": "RS-Yrigoyen - parada: 17",
+        "parada": 17,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.364776,
+          -34.6623775,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#f48fb1",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RS-Yrigoyen",
+        "index": 18,
+        "nombre": "RS-Yrigoyen - parada: 18",
+        "parada": 18,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.2545881,
+          -34.7877261,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#e65100",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RS-Varela",
+        "index": 0,
+        "nombre": "RS-Varela - parada: 0",
+        "parada": 0,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.2780748,
+          -34.7603471,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#e65100",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RS-Varela",
+        "index": 1,
+        "nombre": "RS-Varela - parada: 1",
+        "parada": 1,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.2957634,
+          -34.7343126,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#e65100",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RS-Varela",
+        "index": 2,
+        "nombre": "RS-Varela - parada: 2",
+        "parada": 2,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3090174,
+          -34.7103184,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#e65100",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RS-Varela",
+        "index": 3,
+        "nombre": "RS-Varela - parada: 3",
+        "parada": 3,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3172362,
+          -34.7039982,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#e65100",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RS-Varela",
+        "index": 4,
+        "nombre": "RS-Varela - parada: 4",
+        "parada": 4,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3289108,
+          -34.6947723,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#e65100",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RS-Varela",
+        "index": 5,
+        "nombre": "RS-Varela - parada: 5",
+        "parada": 5,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.342374,
+          -34.6836198,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#e65100",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RS-Varela",
+        "index": 6,
+        "nombre": "RS-Varela - parada: 6",
+        "parada": 6,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.5823995,
+          -34.4252132,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#f9a825",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RN-Milberg",
+        "index": 0,
+        "nombre": "RN-Milberg - parada: 0",
+        "parada": 0,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.576055,
+          -34.4541939,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#f9a825",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RN-Milberg",
+        "index": 1,
+        "nombre": "RN-Milberg - parada: 1",
+        "parada": 1,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.5730646,
+          -34.460561,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#f9a825",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RN-Milberg",
+        "index": 2,
+        "nombre": "RN-Milberg - parada: 2",
+        "parada": 2,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.5674542,
+          -34.4711531,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#f9a825",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RN-Milberg",
+        "index": 3,
+        "nombre": "RN-Milberg - parada: 3",
+        "parada": 3,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.5554543,
+          -34.497266,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#f9a825",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RN-Milberg",
+        "index": 4,
+        "nombre": "RN-Milberg - parada: 4",
+        "parada": 4,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.5261392,
+          -34.510858,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#f9a825",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RN-Milberg",
+        "index": 5,
+        "nombre": "RN-Milberg - parada: 5",
+        "parada": 5,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.5114924,
+          -34.523872,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#f9a825",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RN-Milberg",
+        "index": 6,
+        "nombre": "RN-Milberg - parada: 6",
+        "parada": 6,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.5037909,
+          -34.534293,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#f9a825",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RN-Milberg",
+        "index": 7,
+        "nombre": "RN-Milberg - parada: 7",
+        "parada": 7,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4965329,
+          -34.5440551,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#f9a825",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RN-Milberg",
+        "index": 8,
+        "nombre": "RN-Milberg - parada: 8",
+        "parada": 8,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.6514372,
+          -34.3984727,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#f57c00",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RN-Bancalari",
+        "index": 0,
+        "nombre": "RN-Bancalari - parada: 0",
+        "parada": 0,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.6603769,
+          -34.4059838,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#f57c00",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RN-Bancalari",
+        "index": 1,
+        "nombre": "RN-Bancalari - parada: 1",
+        "parada": 1,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.6656675,
+          -34.4077657,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#f57c00",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RN-Bancalari",
+        "index": 2,
+        "nombre": "RN-Bancalari - parada: 2",
+        "parada": 2,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.6683777,
+          -34.4117649,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#f57c00",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RN-Bancalari",
+        "index": 3,
+        "nombre": "RN-Bancalari - parada: 3",
+        "parada": 3,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.667923,
+          -34.4156084,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#f57c00",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RN-Bancalari",
+        "index": 4,
+        "nombre": "RN-Bancalari - parada: 4",
+        "parada": 4,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.6581362,
+          -34.4234278,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#f57c00",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RN-Bancalari",
+        "index": 5,
+        "nombre": "RN-Bancalari - parada: 5",
+        "parada": 5,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.6427799,
+          -34.4401947,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#f57c00",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RN-Bancalari",
+        "index": 6,
+        "nombre": "RN-Bancalari - parada: 6",
+        "parada": 6,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.6315576,
+          -34.4480579,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#f57c00",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RN-Bancalari",
+        "index": 7,
+        "nombre": "RN-Bancalari - parada: 7",
+        "parada": 7,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.5135909,
+          -34.4735771,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#ffd600",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RN-Maipu",
+        "index": 0,
+        "nombre": "RN-Maipu - parada: 0",
+        "parada": 0,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.5061342,
+          -34.4816514,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#ffd600",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RN-Maipu",
+        "index": 1,
+        "nombre": "RN-Maipu - parada: 1",
+        "parada": 1,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.5042573,
+          -34.4838929,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#ffd600",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RN-Maipu",
+        "index": 2,
+        "nombre": "RN-Maipu - parada: 2",
+        "parada": 2,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.5026107,
+          -34.486349,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#ffd600",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RN-Maipu",
+        "index": 3,
+        "nombre": "RN-Maipu - parada: 3",
+        "parada": 3,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.5015809,
+          -34.487933,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#ffd600",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RN-Maipu",
+        "index": 4,
+        "nombre": "RN-Maipu - parada: 4",
+        "parada": 4,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.5005671,
+          -34.4899901,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#ffd600",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RN-Maipu",
+        "index": 5,
+        "nombre": "RN-Maipu - parada: 5",
+        "parada": 5,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4990813,
+          -34.4926096,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#ffd600",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RN-Maipu",
+        "index": 6,
+        "nombre": "RN-Maipu - parada: 6",
+        "parada": 6,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4978449,
+          -34.4974121,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#ffd600",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RN-Maipu",
+        "index": 7,
+        "nombre": "RN-Maipu - parada: 7",
+        "parada": 7,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.496265,
+          -34.5009237,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#ffd600",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RN-Maipu",
+        "index": 8,
+        "nombre": "RN-Maipu - parada: 8",
+        "parada": 8,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4946449,
+          -34.5041653,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#ffd600",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RN-Maipu",
+        "index": 9,
+        "nombre": "RN-Maipu - parada: 9",
+        "parada": 9,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4919088,
+          -34.5091399,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#ffd600",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RN-Maipu",
+        "index": 10,
+        "nombre": "RN-Maipu - parada: 10",
+        "parada": 10,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4902803,
+          -34.512008,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#ffd600",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RN-Maipu",
+        "index": 11,
+        "nombre": "RN-Maipu - parada: 11",
+        "parada": 11,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4884801,
+          -34.5154419,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#ffd600",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RN-Maipu",
+        "index": 12,
+        "nombre": "RN-Maipu - parada: 12",
+        "parada": 12,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4853951,
+          -34.5215209,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#ffd600",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RN-Maipu",
+        "index": 13,
+        "nombre": "RN-Maipu - parada: 13",
+        "parada": 13,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4836403,
+          -34.5246652,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#ffd600",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RN-Maipu",
+        "index": 14,
+        "nombre": "RN-Maipu - parada: 14",
+        "parada": 14,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4809302,
+          -34.5293564,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#ffd600",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RN-Maipu",
+        "index": 15,
+        "nombre": "RN-Maipu - parada: 15",
+        "parada": 15,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4784485,
+          -34.5340884,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#ffd600",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RN-Maipu",
+        "index": 16,
+        "nombre": "RN-Maipu - parada: 16",
+        "parada": 16,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4771163,
+          -34.5368654,
+          0
+        ]
+      },
+      "properties": {
+        "marker-color": "#ffd600",
+        "marker-size": "medium",
+        "marker-symbol": "square-stroked",
+        "linea": "RN-Maipu",
+        "index": 17,
+        "nombre": "RN-Maipu - parada: 17",
+        "parada": 17,
+        "tipo": "parada-linea"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.5193541,
+          -34.6455653,
+          0
+        ]
+      },
+      "properties": {
+        "tipo": "punto-flex",
+        "marker-color": "#ffddad",
+        "marker-size": "small",
+        "marker-symbol": "circle-stroked",
+        "nombre": "#PUNTOS-FLEX CABA - punto: 0",
+        "index": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.5202695,
+          -34.6311626,
+          0
+        ]
+      },
+      "properties": {
+        "tipo": "punto-flex",
+        "marker-color": "#ffddad",
+        "marker-size": "small",
+        "marker-symbol": "circle-stroked",
+        "nombre": "#PUNTOS-FLEX CABA - punto: 1",
+        "index": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.5222816,
+          -34.6175973,
+          0
+        ]
+      },
+      "properties": {
+        "tipo": "punto-flex",
+        "marker-color": "#ffddad",
+        "marker-size": "small",
+        "marker-symbol": "circle-stroked",
+        "nombre": "#PUNTOS-FLEX CABA - punto: 2",
+        "index": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.5146814,
+          -34.6079874,
+          0
+        ]
+      },
+      "properties": {
+        "tipo": "punto-flex",
+        "marker-color": "#ffddad",
+        "marker-size": "small",
+        "marker-symbol": "circle-stroked",
+        "nombre": "#PUNTOS-FLEX CABA - punto: 3",
+        "index": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.5080672,
+          -34.5862245,
+          0
+        ]
+      },
+      "properties": {
+        "tipo": "punto-flex",
+        "marker-color": "#ffddad",
+        "marker-size": "small",
+        "marker-symbol": "circle-stroked",
+        "nombre": "#PUNTOS-FLEX CABA - punto: 4",
+        "index": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.5020155,
+          -34.5699007,
+          0
+        ]
+      },
+      "properties": {
+        "tipo": "punto-flex",
+        "marker-color": "#ffddad",
+        "marker-size": "small",
+        "marker-symbol": "circle-stroked",
+        "nombre": "#PUNTOS-FLEX CABA - punto: 5",
+        "index": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4921905,
+          -34.5572511,
+          0
+        ]
+      },
+      "properties": {
+        "tipo": "punto-flex",
+        "marker-color": "#ffddad",
+        "marker-size": "small",
+        "marker-symbol": "circle-stroked",
+        "nombre": "#PUNTOS-FLEX CABA - punto: 6",
+        "index": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4821106,
+          -34.5482058,
+          0
+        ]
+      },
+      "properties": {
+        "tipo": "punto-flex",
+        "marker-color": "#ffddad",
+        "marker-size": "small",
+        "marker-symbol": "circle-stroked",
+        "nombre": "#PUNTOS-FLEX CABA - punto: 7",
+        "index": 7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4661961,
+          -34.5419874,
+          0
+        ]
+      },
+      "properties": {
+        "tipo": "punto-flex",
+        "marker-color": "#ffddad",
+        "marker-size": "small",
+        "marker-symbol": "circle-stroked",
+        "nombre": "#PUNTOS-FLEX CABA - punto: 8",
+        "index": 8
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4529637,
+          -34.5488994,
+          0
+        ]
+      },
+      "properties": {
+        "tipo": "punto-flex",
+        "marker-color": "#ffddad",
+        "marker-size": "small",
+        "marker-symbol": "circle-stroked",
+        "nombre": "#PUNTOS-FLEX CABA - punto: 9",
+        "index": 9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4435059,
+          -34.5566587,
+          0
+        ]
+      },
+      "properties": {
+        "tipo": "punto-flex",
+        "marker-color": "#ffddad",
+        "marker-size": "small",
+        "marker-symbol": "circle-stroked",
+        "nombre": "#PUNTOS-FLEX CABA - punto: 10",
+        "index": 10
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4204644,
+          -34.5707602,
+          0
+        ]
+      },
+      "properties": {
+        "tipo": "punto-flex",
+        "marker-color": "#ffddad",
+        "marker-size": "small",
+        "marker-symbol": "circle-stroked",
+        "nombre": "#PUNTOS-FLEX CABA - punto: 11",
+        "index": 11
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4110858,
+          -34.5766437,
+          0
+        ]
+      },
+      "properties": {
+        "tipo": "punto-flex",
+        "marker-color": "#ffddad",
+        "marker-size": "small",
+        "marker-symbol": "circle-stroked",
+        "nombre": "#PUNTOS-FLEX CABA - punto: 12",
+        "index": 12
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4011911,
+          -34.5813958,
+          0
+        ]
+      },
+      "properties": {
+        "tipo": "punto-flex",
+        "marker-color": "#ffddad",
+        "marker-size": "small",
+        "marker-symbol": "circle-stroked",
+        "nombre": "#PUNTOS-FLEX CABA - punto: 13",
+        "index": 13
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3868313,
+          -34.5896094,
+          0
+        ]
+      },
+      "properties": {
+        "tipo": "punto-flex",
+        "marker-color": "#ffddad",
+        "marker-size": "small",
+        "marker-symbol": "circle-stroked",
+        "nombre": "#PUNTOS-FLEX CABA - punto: 14",
+        "index": 14
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3743573,
+          -34.5971149,
+          0
+        ]
+      },
+      "properties": {
+        "tipo": "punto-flex",
+        "marker-color": "#ffddad",
+        "marker-size": "small",
+        "marker-symbol": "circle-stroked",
+        "nombre": "#PUNTOS-FLEX CABA - punto: 15",
+        "index": 15
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3786493,
+          -34.6069349,
+          0
+        ]
+      },
+      "properties": {
+        "tipo": "punto-flex",
+        "marker-color": "#ffddad",
+        "marker-size": "small",
+        "marker-symbol": "circle-stroked",
+        "nombre": "#PUNTOS-FLEX CABA - punto: 16",
+        "index": 16
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3609678,
+          -34.6091247,
+          0
+        ]
+      },
+      "properties": {
+        "tipo": "punto-flex",
+        "marker-color": "#ffddad",
+        "marker-size": "small",
+        "marker-symbol": "circle-stroked",
+        "nombre": "#PUNTOS-FLEX CABA - punto: 17",
+        "index": 17
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3740139,
+          -34.6164715,
+          0
+        ]
+      },
+      "properties": {
+        "tipo": "punto-flex",
+        "marker-color": "#ffddad",
+        "marker-size": "small",
+        "marker-symbol": "circle-stroked",
+        "nombre": "#PUNTOS-FLEX CABA - punto: 18",
+        "index": 18
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3899309,
+          -34.6184216,
+          0
+        ]
+      },
+      "properties": {
+        "tipo": "punto-flex",
+        "marker-color": "#ffddad",
+        "marker-size": "small",
+        "marker-symbol": "circle-stroked",
+        "nombre": "#PUNTOS-FLEX CABA - punto: 19",
+        "index": 19
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4058485,
+          -34.620087,
+          0
+        ]
+      },
+      "properties": {
+        "tipo": "punto-flex",
+        "marker-color": "#ffddad",
+        "marker-size": "small",
+        "marker-symbol": "circle-stroked",
+        "nombre": "#PUNTOS-FLEX CABA - punto: 20",
+        "index": 20
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4193868,
+          -34.6222619,
+          0
+        ]
+      },
+      "properties": {
+        "tipo": "punto-flex",
+        "marker-color": "#ffddad",
+        "marker-size": "small",
+        "marker-symbol": "circle-stroked",
+        "nombre": "#PUNTOS-FLEX CABA - punto: 21",
+        "index": 21
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4385908,
+          -34.6241521,
+          0
+        ]
+      },
+      "properties": {
+        "tipo": "punto-flex",
+        "marker-color": "#ffddad",
+        "marker-size": "small",
+        "marker-symbol": "circle-stroked",
+        "nombre": "#PUNTOS-FLEX CABA - punto: 22",
+        "index": 22
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4536759,
+          -34.6277355,
+          0
+        ]
+      },
+      "properties": {
+        "tipo": "punto-flex",
+        "marker-color": "#ffddad",
+        "marker-size": "small",
+        "marker-symbol": "circle-stroked",
+        "nombre": "#PUNTOS-FLEX CABA - punto: 23",
+        "index": 23
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4672172,
+          -34.6310347,
+          0
+        ]
+      },
+      "properties": {
+        "tipo": "punto-flex",
+        "marker-color": "#ffddad",
+        "marker-size": "small",
+        "marker-symbol": "circle-stroked",
+        "nombre": "#PUNTOS-FLEX CABA - punto: 24",
+        "index": 24
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4874765,
+          -34.6364674,
+          0
+        ]
+      },
+      "properties": {
+        "tipo": "punto-flex",
+        "marker-color": "#ffddad",
+        "marker-size": "small",
+        "marker-symbol": "circle-stroked",
+        "nombre": "#PUNTOS-FLEX CABA - punto: 25",
+        "index": 25
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4971779,
+          -34.6386882,
+          0
+        ]
+      },
+      "properties": {
+        "tipo": "punto-flex",
+        "marker-color": "#ffddad",
+        "marker-size": "small",
+        "marker-symbol": "circle-stroked",
+        "nombre": "#PUNTOS-FLEX CABA - punto: 26",
+        "index": 26
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.5091115,
+          -34.641473,
+          0
+        ]
+      },
+      "properties": {
+        "tipo": "punto-flex",
+        "marker-color": "#ffddad",
+        "marker-size": "small",
+        "marker-symbol": "circle-stroked",
+        "nombre": "#PUNTOS-FLEX CABA - punto: 27",
+        "index": 27
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.50121,
+          -34.6270616,
+          0
+        ]
+      },
+      "properties": {
+        "tipo": "punto-flex",
+        "marker-color": "#ffddad",
+        "marker-size": "small",
+        "marker-symbol": "circle-stroked",
+        "nombre": "#PUNTOS-FLEX CABA - punto: 28",
+        "index": 28
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.507645,
+          -34.6202793,
+          0
+        ]
+      },
+      "properties": {
+        "tipo": "punto-flex",
+        "marker-color": "#ffddad",
+        "marker-size": "small",
+        "marker-symbol": "circle-stroked",
+        "nombre": "#PUNTOS-FLEX CABA - punto: 29",
+        "index": 29
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4979441,
+          -34.6164636,
+          0
+        ]
+      },
+      "properties": {
+        "tipo": "punto-flex",
+        "marker-color": "#ffddad",
+        "marker-size": "small",
+        "marker-symbol": "circle-stroked",
+        "nombre": "#PUNTOS-FLEX CABA - punto: 30",
+        "index": 30
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4985005,
+          -34.605019,
+          0
+        ]
+      },
+      "properties": {
+        "tipo": "punto-flex",
+        "marker-color": "#ffddad",
+        "marker-size": "small",
+        "marker-symbol": "circle-stroked",
+        "nombre": "#PUNTOS-FLEX CABA - punto: 31",
+        "index": 31
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.490818,
+          -34.595835,
+          0
+        ]
+      },
+      "properties": {
+        "tipo": "punto-flex",
+        "marker-color": "#ffddad",
+        "marker-size": "small",
+        "marker-symbol": "circle-stroked",
+        "nombre": "#PUNTOS-FLEX CABA - punto: 32",
+        "index": 32
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4886943,
+          -34.5827286,
+          0
+        ]
+      },
+      "properties": {
+        "tipo": "punto-flex",
+        "marker-color": "#ffddad",
+        "marker-size": "small",
+        "marker-symbol": "circle-stroked",
+        "nombre": "#PUNTOS-FLEX CABA - punto: 33",
+        "index": 33
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4797056,
+          -34.5752751,
+          0
+        ]
+      },
+      "properties": {
+        "tipo": "punto-flex",
+        "marker-color": "#ffddad",
+        "marker-size": "small",
+        "marker-symbol": "circle-stroked",
+        "nombre": "#PUNTOS-FLEX CABA - punto: 34",
+        "index": 34
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4749242,
+          -34.5670439,
+          0
+        ]
+      },
+      "properties": {
+        "tipo": "punto-flex",
+        "marker-color": "#ffddad",
+        "marker-size": "small",
+        "marker-symbol": "circle-stroked",
+        "nombre": "#PUNTOS-FLEX CABA - punto: 35",
+        "index": 35
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4643079,
+          -34.559095,
+          0
+        ]
+      },
+      "properties": {
+        "tipo": "punto-flex",
+        "marker-color": "#ffddad",
+        "marker-size": "small",
+        "marker-symbol": "circle-stroked",
+        "nombre": "#PUNTOS-FLEX CABA - punto: 36",
+        "index": 36
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4531552,
+          -34.5648218,
+          0
+        ]
+      },
+      "properties": {
+        "tipo": "punto-flex",
+        "marker-color": "#ffddad",
+        "marker-size": "small",
+        "marker-symbol": "circle-stroked",
+        "nombre": "#PUNTOS-FLEX CABA - punto: 37",
+        "index": 37
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4426876,
+          -34.5716785,
+          0
+        ]
+      },
+      "properties": {
+        "tipo": "punto-flex",
+        "marker-color": "#ffddad",
+        "marker-size": "small",
+        "marker-symbol": "circle-stroked",
+        "nombre": "#PUNTOS-FLEX CABA - punto: 38",
+        "index": 38
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4193415,
+          -34.5856002,
+          0
+        ]
+      },
+      "properties": {
+        "tipo": "punto-flex",
+        "marker-color": "#ffddad",
+        "marker-size": "small",
+        "marker-symbol": "circle-stroked",
+        "nombre": "#PUNTOS-FLEX CABA - punto: 39",
+        "index": 39
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4060345,
+          -34.5931952,
+          0
+        ]
+      },
+      "properties": {
+        "tipo": "punto-flex",
+        "marker-color": "#ffddad",
+        "marker-size": "small",
+        "marker-symbol": "circle-stroked",
+        "nombre": "#PUNTOS-FLEX CABA - punto: 40",
+        "index": 40
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3928967,
+          -34.6012127,
+          0
+        ]
+      },
+      "properties": {
+        "tipo": "punto-flex",
+        "marker-color": "#ffddad",
+        "marker-size": "small",
+        "marker-symbol": "circle-stroked",
+        "nombre": "#PUNTOS-FLEX CABA - punto: 41",
+        "index": 41
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4054231,
+          -34.6092703,
+          0
+        ]
+      },
+      "properties": {
+        "tipo": "punto-flex",
+        "marker-color": "#ffddad",
+        "marker-size": "small",
+        "marker-symbol": "circle-stroked",
+        "nombre": "#PUNTOS-FLEX CABA - punto: 42",
+        "index": 42
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4237889,
+          -34.6164782,
+          0
+        ]
+      },
+      "properties": {
+        "tipo": "punto-flex",
+        "marker-color": "#ffddad",
+        "marker-size": "small",
+        "marker-symbol": "circle-stroked",
+        "nombre": "#PUNTOS-FLEX CABA - punto: 43",
+        "index": 43
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4570063,
+          -34.6190921,
+          0
+        ]
+      },
+      "properties": {
+        "tipo": "punto-flex",
+        "marker-color": "#ffddad",
+        "marker-size": "small",
+        "marker-symbol": "circle-stroked",
+        "nombre": "#PUNTOS-FLEX CABA - punto: 44",
+        "index": 44
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4867955,
+          -34.6296088,
+          0
+        ]
+      },
+      "properties": {
+        "tipo": "punto-flex",
+        "marker-color": "#ffddad",
+        "marker-size": "small",
+        "marker-symbol": "circle-stroked",
+        "nombre": "#PUNTOS-FLEX CABA - punto: 45",
+        "index": 45
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4806127,
+          -34.6156213,
+          0
+        ]
+      },
+      "properties": {
+        "tipo": "punto-flex",
+        "marker-color": "#ffddad",
+        "marker-size": "small",
+        "marker-symbol": "circle-stroked",
+        "nombre": "#PUNTOS-FLEX CABA - punto: 46",
+        "index": 46
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4822429,
+          -34.6072145,
+          0
+        ]
+      },
+      "properties": {
+        "tipo": "punto-flex",
+        "marker-color": "#ffddad",
+        "marker-size": "small",
+        "marker-symbol": "circle-stroked",
+        "nombre": "#PUNTOS-FLEX CABA - punto: 47",
+        "index": 47
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4713426,
+          -34.6019159,
+          0
+        ]
+      },
+      "properties": {
+        "tipo": "punto-flex",
+        "marker-color": "#ffddad",
+        "marker-size": "small",
+        "marker-symbol": "circle-stroked",
+        "nombre": "#PUNTOS-FLEX CABA - punto: 48",
+        "index": 48
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4703135,
+          -34.5882804,
+          0
+        ]
+      },
+      "properties": {
+        "tipo": "punto-flex",
+        "marker-color": "#ffddad",
+        "marker-size": "small",
+        "marker-symbol": "circle-stroked",
+        "nombre": "#PUNTOS-FLEX CABA - punto: 49",
+        "index": 49
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4603596,
+          -34.5763404,
+          0
+        ]
+      },
+      "properties": {
+        "tipo": "punto-flex",
+        "marker-color": "#ffddad",
+        "marker-size": "small",
+        "marker-symbol": "circle-stroked",
+        "nombre": "#PUNTOS-FLEX CABA - punto: 50",
+        "index": 50
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4483456,
+          -34.5821359,
+          0
+        ]
+      },
+      "properties": {
+        "tipo": "punto-flex",
+        "marker-color": "#ffddad",
+        "marker-size": "small",
+        "marker-symbol": "circle-stroked",
+        "nombre": "#PUNTOS-FLEX CABA - punto: 51",
+        "index": 51
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4377031,
+          -34.5887784,
+          0
+        ]
+      },
+      "properties": {
+        "tipo": "punto-flex",
+        "marker-color": "#ffddad",
+        "marker-size": "small",
+        "marker-symbol": "circle-stroked",
+        "nombre": "#PUNTOS-FLEX CABA - punto: 52",
+        "index": 52
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4274027,
+          -34.5940069,
+          0
+        ]
+      },
+      "properties": {
+        "tipo": "punto-flex",
+        "marker-color": "#ffddad",
+        "marker-size": "small",
+        "marker-symbol": "circle-stroked",
+        "nombre": "#PUNTOS-FLEX CABA - punto: 53",
+        "index": 53
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.416586,
+          -34.5997997,
+          0
+        ]
+      },
+      "properties": {
+        "tipo": "punto-flex",
+        "marker-color": "#ffddad",
+        "marker-size": "small",
+        "marker-symbol": "circle-stroked",
+        "nombre": "#PUNTOS-FLEX CABA - punto: 54",
+        "index": 54
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4296319,
+          -34.6055941,
+          0
+        ]
+      },
+      "properties": {
+        "tipo": "punto-flex",
+        "marker-color": "#ffddad",
+        "marker-size": "small",
+        "marker-symbol": "circle-stroked",
+        "nombre": "#PUNTOS-FLEX CABA - punto: 55",
+        "index": 55
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4516049,
+          -34.6031909,
+          0
+        ]
+      },
+      "properties": {
+        "tipo": "punto-flex",
+        "marker-color": "#ffddad",
+        "marker-size": "small",
+        "marker-symbol": "circle-stroked",
+        "nombre": "#PUNTOS-FLEX CABA - punto: 56",
+        "index": 56
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3818865,
+          -34.6051807,
+          0
+        ]
+      },
+      "properties": {
+        "nombre": "Obelisco",
+        "marker-symbol": "square",
+        "marker-color": "#0288d1",
+        "marker-size": "medium",
+        "tipo": "parada-independiente"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.3821008,
+          -34.6279122,
+          0
+        ]
+      },
+      "properties": {
+        "nombre": "Constitución",
+        "marker-symbol": "square",
+        "marker-color": "#0288d1",
+        "marker-size": "medium",
+        "tipo": "parada-independiente"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.473759,
+          -34.5412111,
+          0
+        ]
+      },
+      "properties": {
+        "nombre": "Pte Saavedra",
+        "marker-symbol": "square",
+        "marker-color": "#0288d1",
+        "marker-size": "medium",
+        "tipo": "parada-independiente"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.420185,
+          -34.580205,
+          0
+        ]
+      },
+      "properties": {
+        "nombre": "Plaza Italia",
+        "marker-symbol": "square",
+        "marker-color": "#0288d1",
+        "marker-size": "medium",
+        "tipo": "parada-independiente"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.5185736,
+          -34.6392188,
+          0
+        ]
+      },
+      "properties": {
+        "nombre": "Liniers",
+        "marker-symbol": "square",
+        "marker-color": "#0288d1",
+        "marker-size": "medium",
+        "tipo": "parada-independiente"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4495378,
+          -34.5593081,
+          0
+        ]
+      },
+      "properties": {
+        "nombre": "Belgrano C",
+        "marker-symbol": "square",
+        "marker-color": "#0288d1",
+        "marker-size": "medium",
+        "tipo": "parada-independiente"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.5102365,
+          -34.5995632,
+          0
+        ]
+      },
+      "properties": {
+        "nombre": "Plaza Devoto",
+        "marker-symbol": "square",
+        "marker-color": "#0288d1",
+        "marker-size": "medium",
+        "tipo": "parada-independiente"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4863173,
+          -34.5745572,
+          0
+        ]
+      },
+      "properties": {
+        "nombre": "Villa Urquiza",
+        "marker-symbol": "square",
+        "marker-color": "#0288d1",
+        "marker-size": "medium",
+        "tipo": "parada-independiente"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.74104,
+          -34.39539,
+          0
+        ]
+      },
+      "properties": {
+        "nombre": "Colectora Oeste",
+        "marker-symbol": "square",
+        "marker-color": "#0288d1",
+        "marker-size": "medium",
+        "tipo": "parada-independiente"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -58.4646826,
+              -34.5351998,
+              0
+            ],
+            [
+              -58.4815721,
+              -34.5427167,
+              0
+            ],
+            [
+              -58.4897391,
+              -34.546757,
+              0
+            ],
+            [
+              -58.4951318,
+              -34.5489891,
+              0
+            ],
+            [
+              -58.4987223,
+              -34.5509029,
+              0
+            ],
+            [
+              -58.5291463,
+              -34.615217,
+              0
+            ],
+            [
+              -58.5268107,
+              -34.653658,
+              0
+            ],
+            [
+              -58.4971694,
+              -34.6416141,
+              0
+            ],
+            [
+              -58.4512071,
+              -34.6296087,
+              0
+            ],
+            [
+              -58.4400358,
+              -34.6274102,
+              0
+            ],
+            [
+              -58.4297355,
+              -34.6262449,
+              0
+            ],
+            [
+              -58.4186614,
+              -34.625181,
+              0
+            ],
+            [
+              -58.3811955,
+              -34.6210164,
+              0
+            ],
+            [
+              -58.3713494,
+              -34.620985,
+              0
+            ],
+            [
+              -58.3628762,
+              -34.6202466,
+              0
+            ],
+            [
+              -58.3557177,
+              -34.6167066,
+              0
+            ],
+            [
+              -58.3636227,
+              -34.5941713,
+              0
+            ],
+            [
+              -58.3695528,
+              -34.5938226,
+              0
+            ],
+            [
+              -58.3807236,
+              -34.5897343,
+              0
+            ],
+            [
+              -58.401521,
+              -34.5759841,
+              0
+            ],
+            [
+              -58.4107437,
+              -34.5676904,
+              0
+            ],
+            [
+              -58.4646826,
+              -34.5351998,
+              0
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "nombre": "Zona Flex CABA",
+        "tipo": "zona-flex",
+        "fill": "#f0c6e1",
+        "stroke-opacity": 1,
+        "stroke": "#fa00e5",
+        "stroke-width": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -58.4503656,
+          -34.6190347,
+          0
+        ]
+      },
+      "properties": {
+        "nombre": "Estadio Ferro",
+        "marker-color": "#b526a9",
+        "marker-size": "large",
+        "marker-symbol": "music",
+        "tipo": "destino"
+      }
+    }
+  ]
+}

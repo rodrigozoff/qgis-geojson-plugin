@@ -1,0 +1,21 @@
+[general]
+name=ZT-PassFlow GeoJSON Converter
+qgisMinimumVersion=3.0
+description=Convierte archivos GeoJSON de ZT-PassFlow a Shapefile, GeoPackage y KML para análisis de transporte
+version=1.0.0
+author=Rodrigo Zoff
+email=rodrigo@zoff.tech
+
+about=Plugin oficial de ZT-PassFlow para convertir archivos GeoJSON a formatos compatibles con herramientas de análisis geoespacial en transporte (Shapefile, GeoPackage, KML). Diseñado específicamente para datos de flujo de pasajeros y análisis de transporte público. Preserva todos los atributos y metadatos de ZT-PassFlow.
+
+tracker=https://github.com/zofftech/zt-passflow-converter/issues
+repository=https://github.com/zofftech/zt-passflow-converter
+tags=python,geojson,shapefile,conversion,transport,geopackage,kml,passflow,zofftech
+
+homepage=https://zoff.tech/zt-passflow
+category=Vector
+icon=icon.png
+experimental=False
+deprecated=False
+
+hasProcessingProvider=no

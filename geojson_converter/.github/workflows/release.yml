@@ -1,0 +1,36 @@
+name: Create Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      
+      - name: Create ZIP
+        run: |
+          cd ..
+          zip -r geojson_converter-${{ github.ref_name }}.zip geojson_converter -x "*.git*" "*.github*" "*ejemplo*" "*__pycache__*"
+          
+      - name: Create Release
+        uses: softprops/action-gh-release@v1
+        with:
+          files: ../geojson_converter-${{ github.ref_name }}.zip
+          body: |
+            ## ZT-PassFlow GeoJSON Converter ${{ github.ref_name }}
+            
+            Plugin para QGIS que convierte archivos GeoJSON a Shapefile, GeoPackage y KML.
+            
+            ### Instalación
+            1. Descarga el archivo ZIP
+            2. Extrae en la carpeta de plugins de QGIS
+            3. Reinicia QGIS y activa el plugin
+            
+            ### Desarrollado por Zoff.tech
+            https://zoff.tech
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

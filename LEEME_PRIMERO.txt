@@ -1,0 +1,63 @@
+╔═══════════════════════════════════════════════════════════════╗
+║                                                               ║
+║  ZT-PassFlow GeoJSON Converter - Plugin para QGIS            ║
+║  Desarrollado por Zoff.tech                                   ║
+║  https://zoff.tech                                            ║
+║                                                               ║
+╚═══════════════════════════════════════════════════════════════╝
+
+📥 INSTALACIÓN RÁPIDA
+═══════════════════════════════════════════════════════════════
+
+1. Descomprime el archivo geojson_converter-v1.0.0.zip
+
+2. Copia la carpeta "geojson_converter" a:
+
+   macOS:
+   ~/Library/Application Support/QGIS/QGIS3/profiles/default/python/plugins/
+
+   Windows:
+   C:\Users\TU_USUARIO\AppData\Roaming\QGIS\QGIS3\profiles\default\python\plugins\
+
+   Linux:
+   ~/.local/share/QGIS/QGIS3/profiles/default/python/plugins/
+
+3. Reinicia QGIS
+
+4. Activa el plugin en:
+   Complementos → Administrar e instalar complementos
+   Busca "ZT-PassFlow GeoJSON Converter" y márcalo
+
+5. Úsalo desde:
+   Vector → ZT-PassFlow Converter → Convertir GeoJSON (ZT-PassFlow)
+
+
+📖 INSTRUCCIONES DETALLADAS
+═══════════════════════════════════════════════════════════════
+
+Lee el archivo: INSTRUCCIONES_INSTALACION.md
+Para instrucciones paso a paso con capturas de pantalla.
+
+
+✨ CARACTERÍSTICAS
+═══════════════════════════════════════════════════════════════
+
+✅ Convierte GeoJSON a Shapefile, GeoPackage y KML
+✅ Conversión por lotes de múltiples archivos
+✅ Fusión de archivos en uno solo
+✅ Filtrado de propiedades/atributos
+✅ Barra de progreso
+✅ Interfaz intuitiva
+
+
+📧 SOPORTE
+═══════════════════════════════════════════════════════════════
+
+Email: rodrigo@zoff.tech
+Web: https://zoff.tech
+
+
+═══════════════════════════════════════════════════════════════
+Desarrollado por Zoff.tech
+Soluciones tecnológicas para análisis de transporte
+═══════════════════════════════════════════════════════════════
